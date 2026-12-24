@@ -10,7 +10,7 @@ When I’m away from the editor, I write fantasy stories and work out the rules 
 
 [Portfolio](https://xavierlee-portfolio.vercel.app) | [LinkedIn](https://www.linkedin.com/in/xavier-lee-li-hongkuan) | [Email](mailto:xavierlee0002@gmail.com)
 
-## Featured projects
+## <img src="./assets/icons/chest.svg" width="32" height="32" align="center" alt=""> Featured projects
 
 | Project | What it does |
 | --- | --- |
@@ -25,7 +25,7 @@ When I’m away from the editor, I write fantasy stories and work out the rules 
 
 [Explore all projects →](https://xavierlee-portfolio.vercel.app/projects)
 
-## Unity tutorials
+## <img src="./assets/icons/book.svg" width="32" height="32" align="center" alt=""> Unity tutorials
 
 - [How to identify a Unity project folder and open it in the editor](https://blog.terresquall.com/2022/11/how-to-identify-a-unity-project-folder-and-open-it-in-the-unity-editor/)
 - [Creating a Rogue-like: Vampire Survivors](https://blog.terresquall.com/series/creating-a-rogue-like-vampire-survivors/) | [Watch the series](https://www.youtube.com/playlist?list=PLgXA5L5ma2Bveih0btJV58REE2mzfQLOQ)
