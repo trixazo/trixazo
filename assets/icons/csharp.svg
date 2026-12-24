@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>C#</title>
+  <path fill="#20333c" d="M4 0h24v2h2v2h2v24h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2z"/>
+  <path fill="#c7acf4" d="M16 3l12 7v12l-12 7-12-7V10z"/><path stroke="#262841" stroke-width="2.5" fill="none" d="M16 12a5.5 5.5 0 1 0 0 8"/><path stroke="#262841" stroke-width="1.5" d="M20 11l-1 10m5-10-1 10m-6-7h9m-9 4h9"/>
+</svg>
