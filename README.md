@@ -8,7 +8,7 @@ I build games in Unity and write tutorials for people making their first one. I 
 
 When I’m away from the editor, I write fantasy stories and work out the rules of magic in my fictional worlds.
 
-[Portfolio](https://xavierlee-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/xavier-lee-li-hongkuan) · [Email](mailto:xavierlee0002@gmail.com)
+[Portfolio](https://xavierlee-portfolio.vercel.app) | [LinkedIn](https://www.linkedin.com/in/xavier-lee-li-hongkuan) | [Email](mailto:xavierlee0002@gmail.com)
 
 ## Featured projects
 
@@ -19,14 +19,15 @@ When I’m away from the editor, I write fantasy stories and work out the rules 
 | [AwareNurse](https://xavierlee-portfolio.vercel.app/projects/awarenurse) | A collection of onboarding minigames for nurses at KK Women’s and Children’s Hospital. |
 | [Night Shift](https://xavierlee-portfolio.vercel.app/projects/nightshift) | A 3D tower defence game where you fend off waves of ghosts. |
 
-**Game development** · Unity, C#  
-**Web development** · React, Next.js, TypeScript, Python
+**Game development** | <img src="./assets/icons/unity.svg" width="24" height="24" align="center" alt=""> Unity | <img src="./assets/icons/csharp.svg" width="24" height="24" align="center" alt=""> C#
+
+**Web development** | <img src="./assets/icons/react.svg" width="24" height="24" align="center" alt=""> React | <img src="./assets/icons/nextjs.svg" width="24" height="24" align="center" alt=""> Next.js | <img src="./assets/icons/typescript.svg" width="24" height="24" align="center" alt=""> TypeScript | <img src="./assets/icons/python.svg" width="24" height="24" align="center" alt=""> Python
 
 [Explore all projects →](https://xavierlee-portfolio.vercel.app/projects)
 
 ## Unity tutorials
 
 - [How to identify a Unity project folder and open it in the editor](https://blog.terresquall.com/2022/11/how-to-identify-a-unity-project-folder-and-open-it-in-the-unity-editor/)
-- [Creating a Rogue-like: Vampire Survivors](https://blog.terresquall.com/series/creating-a-rogue-like-vampire-survivors/) · [Watch the series](https://www.youtube.com/playlist?list=PLgXA5L5ma2Bveih0btJV58REE2mzfQLOQ)
+- [Creating a Rogue-like: Vampire Survivors](https://blog.terresquall.com/series/creating-a-rogue-like-vampire-survivors/) | [Watch the series](https://www.youtube.com/playlist?list=PLgXA5L5ma2Bveih0btJV58REE2mzfQLOQ)
 
 [More articles and videos →](https://xavierlee-portfolio.vercel.app/content)

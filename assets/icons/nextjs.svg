@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Next.js</title>
+  <path fill="#20333c" d="M4 0h24v2h2v2h2v24h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2z"/>
+  <circle cx="16" cy="16" r="12" fill="#edf2ef"/><path stroke="#19272c" stroke-width="2.4" fill="none" d="M11 22V10l12 16M21 10v9"/>
+</svg>
